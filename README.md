@@ -1,11 +1,12 @@
-# 🚗 Gestión Vehicular — Spring Boot + Vaadin
+#  Gestión Vehicular — Spring Boot + Vaadin
 
 Sistema full-stack de gestión vehicular que implementa los **4 pilares de la POO en Java**
 con interfaz de usuario construida con **Vaadin** y backend en **Spring Boot**.
 
 ---
 
-## ✅ Cumplimiento de criterios de evaluación
+##  Cumplimiento de criterios de evaluación
+
 
 | # | Criterio | Dónde se implementa |
 |---|----------|---------------------|
@@ -59,29 +60,6 @@ GestionVehicular/
 
 ---
 
-## ▶️ Cómo ejecutar
-
-### Requisitos
-- **Java 21** (o mínimo Java 17)
-- **Maven 3.8+** (o usar el wrapper `./mvnw`)
-
-### Opción A — IntelliJ IDEA
-1. Abre la carpeta `GestionVehicular/` como proyecto Maven.
-2. Espera a que IntelliJ descargue las dependencias (Vaadin puede tardar la primera vez).
-3. Ejecuta `GestionVehicularApplication.java` → botón ▶.
-4. Abre el navegador en `http://localhost:8080`.
-
-### Opción B — Terminal
-```bash
-cd GestionVehicular
-./mvnw spring-boot:run
-```
-Luego abre `http://localhost:8080`.
-
-> ⚠️ **Primera ejecución**: Vaadin descarga assets de frontend (~200 MB). Puede tardar 2-3 minutos. Las siguientes ejecuciones son rápidas.
-
----
-
 ## 🖥️ Funcionalidades de la UI (Vaadin)
 
 - ✅ Tabla con todos los vehículos registrados (Grid interactiva)
@@ -94,28 +72,4 @@ Luego abre `http://localhost:8080`.
 
 ---
 
-## 📋 Sobrecarga de métodos — resumen rápido
-
-```java
-// En Vehiculo.java — 3 sobrecargas de cotizarAlquiler:
-vehiculo.cotizarAlquiler(7);                        // solo días
-vehiculo.cotizarAlquiler(7, 10.0);                  // días + descuento %
-vehiculo.cotizarAlquiler(7, 10.0, true);            // días + descuento + seguro
-
-// En Asegurable.java — 2 sobrecargas:
-vehiculo.calcularCostoSeguro();                     // mensual base
-vehiculo.calcularCostoSeguro(3);                    // para N meses
-
-// En AutoMovil.java:
-auto.esAptoParaPasajeros(5);                        // sin equipaje
-auto.esAptoParaPasajeros(5, true);                  // con equipaje extra
-
-// En Motocicleta.java:
-moto.esAptaParaRuta("carretera");                   // sin clima
-moto.esAptaParaRuta("carretera", true);             // con lluvia
-
-// En CamionCarga.java:
-camion.puedeTransportarCarga(10.0);                 // sin margen
-camion.puedeTransportarCarga(10.0, 15.0);           // con margen de seguridad %
-```
 # GestionVehicular
