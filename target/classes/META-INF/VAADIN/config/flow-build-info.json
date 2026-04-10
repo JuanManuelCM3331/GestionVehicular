@@ -1,0 +1,17 @@
+{
+  "productionMode": false,
+  "eagerServerLoad": false,
+  "npmFolder": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular",
+  "node.version": "v20.11.1",
+  "node.download.root": "https://nodejs.org/dist/",
+  "frontendFolder": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\frontend",
+  "connect.javaSourceFolder": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\src\\main\\java",
+  "javaResourceFolder": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\src\\main\\resources",
+  "connect.applicationProperties": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\src\\main\\resources\\application.properties",
+  "connect.openApiFile": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\target\\generated-resources\\openapi.json",
+  "project.frontend.generated": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\frontend\\generated",
+  "pnpm.enable": false,
+  "bun.enable": false,
+  "require.home.node": false,
+  "build.folder": "target"
+}
