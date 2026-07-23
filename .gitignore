@@ -1,0 +1,58 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+.m2/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+.c9/
+*.sublime-workspace
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Logs
+*.log
+hs_err_pid*.log
+
+# Runtime
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.o
+*.class
+
+# Generated files
+frontend/generated/
+src/main/frontend/
+
+# Misc
+*.orig
+.editorconfig
