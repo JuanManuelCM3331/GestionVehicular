@@ -1,21 +1,7 @@
-#  Gestión Vehicular — Spring Boot + React
+#  Gestión Vehicular — Spring Boot + Vaadin
 
 Sistema full-stack de gestión vehicular que implementa los **4 pilares de la POO en Java**
-con interfaz de usuario construida con **React** y backend en **Spring Boot**.
-
----
-
-##  Actualización: Refactorización a React
-
-Este proyecto ha sido refactorizado para utilizar **React** como frontend moderno, reemplazando Vaadin con una interfaz de usuario más flexible y moderna.
-
-### 🔄 Cambios Principales:
-
-- ✅ **Backend**: Spring Boot REST API (sin Vaadin)
-- ✅ **Frontend**: React 18 con componentes funcionales
-- ✅ **HTTP Client**: Axios para consumir la API
-- ✅ **Build**: Maven compila automáticamente el frontend React
-- ✅ **Servidor**: Express/Spring Boot sirve archivos estáticos
+con interfaz de usuario construida con **Vaadin** y backend en **Spring Boot**.
 
 ---
 

@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "C:/Users/JuanMa3331/Downloads/GestionVehicular/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/JuanMa3331/Downloads/GestionVehicular/frontend/generated/jar-resources",
+  "staticOutput": "C:/Users/JuanMa3331/Downloads/GestionVehicular/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/Users/JuanMa3331/Downloads/GestionVehicular/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/Users/JuanMa3331/Downloads/GestionVehicular/target/dev-bundle/config",
+  "jarResourcesFolder": "C:/Users/JuanMa3331/Downloads/GestionVehicular/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "C:\\Users\\JuanMa3331\\Downloads\\GestionVehicular\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
